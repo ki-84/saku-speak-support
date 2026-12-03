@@ -1,6 +1,6 @@
-# サクスピ Saku Speakのサイト
+# サクスピのサイト
 
-Saku SpeakのiPhone・iPadアプリ紹介、サポート、プライバシーの静的サイトです。GitHub Pagesは `main` のルートを公開元にします。
+サクスピのiPhone・iPadアプリ紹介、サポート、プライバシーの静的サイトです。GitHub Pagesは `main` のルートを公開元にします。
 
 - [アプリ紹介](https://ki-84.github.io/saku-speak-support/)
 - [サポート](https://ki-84.github.io/saku-speak-support/support.html)
@@ -16,7 +16,7 @@ ImageGenの組み込みツールで生成した写真をWebPに書き出しま�
 
 ```text
 Use case: photorealistic-natural
-Asset type: landscape editorial hero photograph for Saku Speak, a Japanese iPhone app for speaking English at work
+Asset type: landscape editorial hero photograph for サクスピ, a Japanese iPhone app for speaking English at work
 Primary request: produce one authentic editorial photograph of a small cross-border business meeting in Tokyo, capturing the pause as a Japanese professional listens to a follow-up question and considers a reply.
 Scene/backdrop: quiet contemporary meeting room with dark green-tinted glass, daylight from a large window, and a restrained walnut table. Honest, lived-in materials and slight imperfections.
 Subject: the main subject is a Japanese woman in her mid to late 30s with shoulder-length dark hair, wearing a well-cut navy jacket over a simple warm gray top. She is seated, attentive and composed, a little thoughtful, naturally looking toward the person speaking rather than the camera. A single foreign colleague is visible only from behind or softly out-of-focus in the left foreground. Hands, if visible, rest naturally on the table near a closed notebook.
